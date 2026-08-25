@@ -1,0 +1,52 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd",
+    "cache_hash": "b86730e0883505fd",
+    "cache_meta_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "HYPE": 0
+    },
+    "coins": [
+        "HYPE"
+    ],
+    "coins_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "fb6231b2242e7e7ba872593922b33b8ca3703780d5a74329e57dc923727ae2c0",
+        "candidate_report": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "coins": "443320afbd6439629634291a244c0780837725180019a7840243906475fc6ed0",
+        "hlcvs": "acf0b57c0fb41585947b9988d2b2b4937be63c529fa90071fb851aa64eee1792",
+        "market_specific_settings": "dff6bb2d1e1c7e9d737825900e5d6f3826df4ba08aefb91a422ff711318fc5f0",
+        "timestamps": "22898566fa40f27082cf8cb3ab07a6676c4e51ca9f62358c5fca1a20395ada31"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "bybit",
+    "hlcv_cache_dir": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd",
+    "hlcvs_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "source_selection": {},
+        "volume_normalization": {}
+    },
+    "requested_end_date": "2026-08-23",
+    "requested_start_date": "2021-04-20",
+    "side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb8/caches/hlcvs_data/bybit__HYPE__2024-12-05_to_2026-08-23__b86730e0883505fd/timestamps.npy.gz"
+}
