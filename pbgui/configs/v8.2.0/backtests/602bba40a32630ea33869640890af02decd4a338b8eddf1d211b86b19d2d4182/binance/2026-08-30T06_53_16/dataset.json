@@ -1,0 +1,56 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "DOGE",
+            "SHIB"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759",
+    "cache_hash": "6461644d4d8ae759",
+    "cache_meta_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "DOGE": 0,
+        "SHIB": 1
+    },
+    "coins": [
+        "DOGE",
+        "SHIB"
+    ],
+    "coins_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "78bd6882df9dcd61b35bc0a312a7114420620d42b21250957062be7cb52da399",
+        "candidate_report": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "coins": "b9b730e0161230c998f15c3971f3150171bcf5c88936260db58ddbc44ba1e7fb",
+        "hlcvs": "b49b6d46f35906258a897d5ffce4ae9e9611fe5a0ffeadffc76348a05331ecd5",
+        "market_specific_settings": "be31e2d3b722a8536d51b0b12d1e1f42911b7077034e369c80d9eadab515272f",
+        "timestamps": "6160b7e4a2224d3d7057dfea79b4001841caa9c701512cd17703542ee2bb2068"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "binance",
+    "hlcv_cache_dir": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759",
+    "hlcvs_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "source_selection": {},
+        "volume_normalization": {}
+    },
+    "requested_end_date": "2026-08-30",
+    "requested_start_date": "2020-01-01",
+    "side_membership": {
+        "long": [
+            "DOGE",
+            "SHIB"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb8/caches/hlcvs_data/binance__DOGE_SHIB__2020-07-10_to_2026-08-30__6461644d4d8ae759/timestamps.npy.gz"
+}
