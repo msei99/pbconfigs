@@ -1,0 +1,83 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "DOGE"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406",
+    "cache_hash": "d9013c1d63189406",
+    "cache_meta_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "DOGE": 0
+    },
+    "coins": [
+        "DOGE"
+    ],
+    "coins_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "1ded29555196d4ede275700870322b0f3edb54eae25cba34a2537bf6ae1ca08c",
+        "candidate_report": "d064dce9003623505952f5788efbf2ec5db9876e4bb0066690265f02e7e653b0",
+        "coins": "40a8fbbc1a407f4a21bd3cf7acf0326827fdf1d40b04e224b0355ab2e9edb098",
+        "hlcvs": "c498c3f6f7aecf5167c775c2f7762547463f3729c3776fc86e58838e338510c4",
+        "market_specific_settings": "f2a35c96d7c1422cbd412642f01fee08b7bbab5818c502b6c8d55ca26d076787",
+        "timestamps": "a1217ec1d737f4e4786a94b906e975d20ff511cb623682f5aeae29a71b14f41e"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "combined",
+    "hlcv_cache_dir": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406",
+    "hlcvs_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "source_selection": {
+            "DOGE": {
+                "configured_priority": [
+                    "bybit",
+                    "binance"
+                ],
+                "forced": false,
+                "selected_exchange": "binance",
+                "selected_quality": {
+                    "coverage_count": 3146401,
+                    "first_ts": 1599523200000,
+                    "full_range": true,
+                    "gap_count": 0,
+                    "last_ts": 1788307200000
+                },
+                "selection_reason": "configured_priority_among_full_range_candidates"
+            }
+        },
+        "volume_normalization": {
+            "enabled": true,
+            "exchange_counts": {
+                "binance": 1
+            },
+            "method": "single_exchange_identity",
+            "pair_estimates": {},
+            "reference_exchange": "binance",
+            "reference_selection_reason": "configured_exchange_priority",
+            "scale_factors_to_reference": {
+                "binance": 1.0
+            },
+            "window_end_ts_exclusive": 1788307200000,
+            "window_start_ts": 1783123200000
+        }
+    },
+    "requested_end_date": "2026-09-02",
+    "requested_start_date": "2020-08-05",
+    "side_membership": {
+        "long": [
+            "DOGE"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__DOGE__2020-09-08_to_2026-09-02__d9013c1d63189406/timestamps.npy.gz"
+}
