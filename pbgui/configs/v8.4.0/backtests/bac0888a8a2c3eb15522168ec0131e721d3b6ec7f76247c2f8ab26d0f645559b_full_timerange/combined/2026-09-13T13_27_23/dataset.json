@@ -1,0 +1,83 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "ETH"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a",
+    "cache_hash": "cd0ac67aa5e99e3a",
+    "cache_meta_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "ETH": 0
+    },
+    "coins": [
+        "ETH"
+    ],
+    "coins_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "5485d8232a5a3ee325bc65f93b8dc9035ea92a1273690cb6f196875a17c6c5aa",
+        "candidate_report": "c1ba169691488e17c3ef8276e11b52d3156b4ca9ca4957ac289204cb21ab77aa",
+        "coins": "d6ee446777bb15e307f02eb639f0151e2c9b5677fba17a3b6f072ad26d687a62",
+        "hlcvs": "9700c16998b3eae1aae5061b3b1ab00bc3426ef2041bfffb22be33fd5804fec6",
+        "market_specific_settings": "dd4311f9674e3d27918384bf3f99cd15a277c82d2964e7d47ba28440e70f1bf1",
+        "timestamps": "6950ea7503d0859c2d7a15f4c91dbeac94c6c138e1391cbdaacbef6fde3580fb"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "combined",
+    "hlcv_cache_dir": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a",
+    "hlcvs_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "source_selection": {
+            "ETH": {
+                "configured_priority": [
+                    "binance",
+                    "bybit"
+                ],
+                "forced": false,
+                "selected_exchange": "binance",
+                "selected_quality": {
+                    "coverage_count": 3484801,
+                    "first_ts": 1579996800000,
+                    "full_range": true,
+                    "gap_count": 0,
+                    "last_ts": 1789084800000
+                },
+                "selection_reason": "configured_priority_among_full_range_candidates"
+            }
+        },
+        "volume_normalization": {
+            "enabled": true,
+            "exchange_counts": {
+                "binance": 1
+            },
+            "method": "single_exchange_identity",
+            "pair_estimates": {},
+            "reference_exchange": "binance",
+            "reference_selection_reason": "configured_exchange_priority",
+            "scale_factors_to_reference": {
+                "binance": 1.0
+            },
+            "window_end_ts_exclusive": 1789084800000,
+            "window_start_ts": 1783900800000
+        }
+    },
+    "requested_end_date": "2026-09-11",
+    "requested_start_date": "2019-12-23",
+    "side_membership": {
+        "long": [
+            "ETH"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb8/caches/hlcvs_data/combined__ETH__2020-01-26_to_2026-09-11__cd0ac67aa5e99e3a/timestamps.npy.gz"
+}
