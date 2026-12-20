@@ -1,0 +1,754 @@
+{
+  "layout_version": 2,
+  "started_at": "2026-12-16T17:28:54.809Z",
+  "setup_sha256": "098394de4fc6762eda17185d5daed322cc8c41ee0dbf09986a659e01c6f932af",
+  "run_id": "480555359e6e432b832a1f6980dcc975",
+  "setup": {
+    "version": 1,
+    "config": {
+      "bot": {
+        "global": {
+          "entry_cooldown": {
+            "base_duration_minutes": 14.216792,
+            "max_duration_minutes": 360,
+            "min_duration_minutes": 1,
+            "weights_minutes": {
+              "adverse_directionality": 86.71091,
+              "exposure_ratio": 18.780769
+            }
+          },
+          "forager": {
+            "always_include": [],
+            "log_range_ema_span_minutes": 1856.2118,
+            "rms_directionality_ema_span_minutes": 2179.8856,
+            "score_hysteresis_margin": 0.02,
+            "score_weights": {
+              "ema_readiness": 0.22812909201597234,
+              "log_range": 0.3887780283123959,
+              "rms_directionality": 0.34923144063945005,
+              "volume": 0.033861439032181764
+            },
+            "volume_ema_span_minutes": 479.49336
+          },
+          "risk": {
+            "hsl": {
+              "cooldown_after_red_minutes": 2160,
+              "drawdown_fraction_ema_span_minutes": 720,
+              "drawdown_threshold_fraction": 0.15,
+              "enabled": false,
+              "memory_ema_span_minutes": 43200,
+              "panic_close_order_type": "limit",
+              "scale_budget_with_excess_allowance": false
+            },
+            "max_positions": 1,
+            "position_exposure_enforcer": {
+              "enabled": false,
+              "threshold_ratio": 1
+            },
+            "total_exposure_enforcer": {
+              "enabled": false,
+              "policy": "reduce_overweight",
+              "threshold_ratio": 1
+            },
+            "total_wallet_exposure_limit_ratio": 4.72,
+            "unstuck": {
+              "ema_distance_fraction": -0.047491595,
+              "ema_gating_enabled": true,
+              "ema_span_0_minutes": 431.30526,
+              "ema_span_1_minutes": 2460.1193,
+              "enabled": false,
+              "exposure_trigger_ratio": 0.55261617,
+              "loss_allowance_fraction": 0.0037045229
+            },
+            "we_excess_allowance_fraction": 0.48089194
+          },
+          "strategy": {
+            "ema_anchor": {
+              "base_qty_fraction": 0.1899,
+              "ema_span_0_minutes": 2672,
+              "ema_span_1_minutes": 2248,
+              "entry_qty_exposure_coefficient": 0.63,
+              "inventory_offset_exposure_coefficient": 0.225,
+              "offset_base": 0.0187,
+              "offset_log_range_1h_slope": 0.6657200000000001,
+              "offset_log_range_1m_slope": 0.15521000000000001,
+              "offset_log_range_ema_span_1h_candles": 524,
+              "offset_log_range_ema_span_minutes": 212
+            }
+          },
+          "universe": {
+            "approved_coins": [
+              "HYPE"
+            ],
+            "filter_by_min_effective_cost": true,
+            "ignored_coins": [],
+            "minimum_coin_age_days": 0
+          }
+        },
+        "long": {
+          "enabled": true,
+          "risk": {
+            "hsl": {
+              "enabled": false
+            },
+            "max_positions": 1
+          },
+          "universe": {
+            "approved_coins": [
+              "HYPE"
+            ]
+          }
+        },
+        "portfolio": {
+          "execution": {
+            "market_order_near_touch_fraction": 0.001,
+            "market_orders_allowed": false
+          },
+          "hedge_mode": false,
+          "risk": {
+            "hsl": {
+              "scope": "coin"
+            },
+            "loss_realization": {
+              "loss_gate": {
+                "enabled": false
+              },
+              "memory_ema_span_minutes": 85511.137
+            }
+          },
+          "strategy_kind": "ema_anchor",
+          "warmup": {
+            "activation_span_fraction": 0.3,
+            "max_minutes": null
+          }
+        },
+        "short": {
+          "enabled": false,
+          "risk": {
+            "hsl": {
+              "enabled": false
+            },
+            "max_positions": 0,
+            "total_wallet_exposure_limit_ratio": 0
+          },
+          "universe": {
+            "approved_coins": [
+              "HYPE"
+            ],
+            "ignored_coins": []
+          }
+        }
+      },
+      "backtest": {
+        "btc_collateral_target_ratio": 0,
+        "candle_interval_minutes": 1,
+        "coin_sources": {},
+        "dynamic_wel_by_tradability": true,
+        "end_date": "2026-12-16",
+        "equity_floor_fraction": 0.05,
+        "ew_half_life_days": 360.0,
+        "exchanges": [
+          "bybit",
+          "hyperliquid"
+        ],
+        "filter_by_min_effective_cost": {
+          "long": true,
+          "short": true
+        },
+        "gap_tolerance_ohlcvs_minutes": 120,
+        "hlcvs_data_override_mode": "intersection",
+        "hsl_detailed_report": false,
+        "limit_order_fill_buffer_fraction": 0.0005,
+        "maker_fee_override_fraction": 0.0004,
+        "market_order_slippage_fraction": 0.0005,
+        "market_settings": {
+          "overrides": {},
+          "overrides_by_exchange": {}
+        },
+        "market_settings_sources": {},
+        "max_usd_debt_to_wallet_value_ratio": null,
+        "organillo_csv": null,
+        "organillo_sha256": null,
+        "reducer": {
+          "default": "mean"
+        },
+        "scenarios": [
+          {
+            "label": "base"
+          },
+          {
+            "coins": [
+              "AAVE",
+              "APT",
+              "BNB",
+              "ENA",
+              "ETC",
+              "GRAM",
+              "INJ",
+              "LTC",
+              "ONDO",
+              "TAO",
+              "XLM",
+              "ZEC"
+            ],
+            "label": "subset_1"
+          },
+          {
+            "coins": [
+              "ADA",
+              "ARB",
+              "AVAX",
+              "BTC",
+              "DOGE",
+              "ETH",
+              "HBAR",
+              "MORPHO",
+              "POL",
+              "SOL",
+              "UNI",
+              "XMR"
+            ],
+            "label": "subset_2"
+          },
+          {
+            "coins": [
+              "ALGO",
+              "ASTER",
+              "BCH",
+              "DOT",
+              "FIL",
+              "HYPE",
+              "LINK",
+              "NEAR",
+              "QNT",
+              "SUI",
+              "TRX",
+              "WLD",
+              "XRP"
+            ],
+            "label": "subset_3"
+          },
+          {
+            "end_date": "2023-06-01",
+            "label": "bear_2022",
+            "start_date": "2022-01-01"
+          },
+          {
+            "label": "cost_stress_2x",
+            "overrides": {
+              "backtest.limit_order_fill_buffer_fraction": 0.001,
+              "backtest.maker_fee_override_fraction": 0.0008
+            }
+          }
+        ],
+        "start_date": "2025-01-16T00:00:00",
+        "starting_balance": 100000,
+        "suite_enabled": false,
+        "taker_fee_override_fraction": 0.00055,
+        "volume_normalization": true
+      },
+      "coin_overrides": {}
+    },
+    "data": {
+      "coins": [
+        "HYPE"
+      ],
+      "hlcvs": {
+        "shape": [
+          1050160,
+          1,
+          4
+        ],
+        "dtype": "<f8",
+        "sha256": "5fdea05ba000465acfb162df93bd273168ea0ca33fa0555c57f92ab66a35ae0c"
+      },
+      "btc_usd": {
+        "shape": [
+          1050160
+        ],
+        "dtype": "<f8",
+        "sha256": "df09520b3432005c08ab819cb62ababc4cbb6e8bc8364b46063a93605754a8f0"
+      },
+      "timestamps": {
+        "shape": [
+          1050160
+        ],
+        "dtype": "<i8",
+        "sha256": "35e97ea7c71fe5c9ebafe0ccdc5148e0421c6142c1fa3eff848a0132134644b6"
+      },
+      "market_settings_sha256": "999d35c85b0e858a367831af91e17ccf4b938c7a3e241083b5e90fe5bfdd6e3b"
+    },
+    "implementation": {
+      "version": 2,
+      "python_source_sha256": "f77bf0ff00bb1e6614f8c9f49da7c59ac1c792fe3e96b49e5bb53f293fff4bc2",
+      "python_runtime": {
+        "implementation": "cpython",
+        "version": [
+          3,
+          12,
+          3
+        ]
+      },
+      "python_dependencies": {
+        "distributions": [
+          {
+            "name": "Deprecated",
+            "version": "3.0.1",
+            "metadata_sha256": "f51c5aff754a4becbc9ab9739829c5914de430644c325acf02ad77c4102ca009"
+          },
+          {
+            "name": "Flask",
+            "version": "3.0.3",
+            "metadata_sha256": "7b13da872e1a6a18d5fa662a77da9be4734ff21681fc8c53b9aa2da12bc2b5a8"
+          },
+          {
+            "name": "Jinja2",
+            "version": "3.1.6",
+            "metadata_sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+          },
+          {
+            "name": "MarkupSafe",
+            "version": "3.0.4",
+            "metadata_sha256": "66767d76388ece15d49d50dafb655891ef5d868715e7128e7f7d737a70b353c4"
+          },
+          {
+            "name": "Werkzeug",
+            "version": "3.0.6",
+            "metadata_sha256": "8a6df51ec3a7c25a9776934c2bd41e22a64da3c851895065ee90aeb33dc2f2c5"
+          },
+          {
+            "name": "about-time",
+            "version": "4.2.1",
+            "metadata_sha256": "8b55a1b84aee763d9df253a213bfb64f12698e89916faff2a92cf254f85be589"
+          },
+          {
+            "name": "aiohappyeyeballs",
+            "version": "2.7.1",
+            "metadata_sha256": "e68d1bf48aec9dcc2767343dedec25e12860085cba180e10bc3d3bdd031602ba"
+          },
+          {
+            "name": "aiohttp",
+            "version": "3.14.1",
+            "metadata_sha256": "952aede2d0ed99def28680d24c4ab434da14f1c4838df0c902e38208758a8a5d"
+          },
+          {
+            "name": "aiohttp-fast-zlib",
+            "version": "0.3.0",
+            "metadata_sha256": "0b483af4dd52ffb685cf582c845854f181ea89c2c96329706a54343020cd807f"
+          },
+          {
+            "name": "aiosignal",
+            "version": "1.4.0",
+            "metadata_sha256": "09247ef1da8bc696728d47130e702e4307f6f7d101d6c485bff9f3a71ce7008d"
+          },
+          {
+            "name": "alive-progress",
+            "version": "3.3.0",
+            "metadata_sha256": "dbcfb98d0c5f4ead2c11595e89a3ca7bdd047a0dcd68f7aacccd35629bc2a3b6"
+          },
+          {
+            "name": "attrs",
+            "version": "26.1.0",
+            "metadata_sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+          },
+          {
+            "name": "autograd",
+            "version": "1.9.1",
+            "metadata_sha256": "5161ef3b8c7afb41d5337c3bdc800fb20c3c91e804daa29969c9f3a911ffc1b9"
+          },
+          {
+            "name": "blinker",
+            "version": "1.9.0",
+            "metadata_sha256": "b8846233cc238db1e40ad6c2c93bdcb54dfb200664d2411ee64c4095dd5dbf30"
+          },
+          {
+            "name": "ccxt",
+            "version": "4.5.66",
+            "metadata_sha256": "0071e2db24d9144e5927ccabc5e7d1708afc942e8dc537edc16f481784407120"
+          },
+          {
+            "name": "certifi",
+            "version": "2026.6.17",
+            "metadata_sha256": "ea15c09edd1ad9e97bc66d9ef71bcfb910a7b592e374a0a437cd5ee3b134c0df"
+          },
+          {
+            "name": "cffi",
+            "version": "2.0.0",
+            "metadata_sha256": "b98ce7e3417af089bc12d5c73412d9b3b1683ccf8ec73c986c35ac8c9be1ba39"
+          },
+          {
+            "name": "charset-normalizer",
+            "version": "3.4.7",
+            "metadata_sha256": "2bc94af0bf0b699d5898abd62eddf3124a48c6208e0b9f31361cc542b7d02714"
+          },
+          {
+            "name": "click",
+            "version": "8.5.1",
+            "metadata_sha256": "63d23e734a4c63191d956c85a399291729141377c9af847dcd2b4b450e0b81cc"
+          },
+          {
+            "name": "cma",
+            "version": "4.6.0",
+            "metadata_sha256": "0f6cf57557f079ecb4e8cff141faa341dbbeb33bb014448dadf45d2ff05bbb88"
+          },
+          {
+            "name": "coincurve",
+            "version": "21.0.0",
+            "metadata_sha256": "5ea4f63a5042b5c684acf95808ad327e5fa3bd235d6eacfafba02ee896b78923"
+          },
+          {
+            "name": "contourpy",
+            "version": "1.3.3",
+            "metadata_sha256": "c43cef86baef09cff9c77975e578fa8cca0c9454df40dc176938b499a63de54a"
+          },
+          {
+            "name": "cryptography",
+            "version": "49.0.0",
+            "metadata_sha256": "1fc839d24efc355f0e5c507aa807822bca4371e732603b6d3e92b24038deded2"
+          },
+          {
+            "name": "cycler",
+            "version": "0.12.1",
+            "metadata_sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36"
+          },
+          {
+            "name": "dash",
+            "version": "2.18.2",
+            "metadata_sha256": "c6537ac5655f1b6d0be2e7e2dcb00a31c4f7e321cdedaf5c13e652cbbed8aa89"
+          },
+          {
+            "name": "dash-bootstrap-components",
+            "version": "1.6.0",
+            "metadata_sha256": "bdba83a1abd8986e3b9758cc3d39aa19dac43c44b4f1ca5757cd1d131c79a012"
+          },
+          {
+            "name": "dash-core-components",
+            "version": "2.0.0",
+            "metadata_sha256": "311b3e8bb3ee5946bf7b8b5baf2393dfa72479bc621eb7ad0929a21d4a204872"
+          },
+          {
+            "name": "dash-html-components",
+            "version": "2.0.0",
+            "metadata_sha256": "59ff47da09df2bece634c4a460fe80021f50ca22204eab24725fd7fd76f1854f"
+          },
+          {
+            "name": "dash-table",
+            "version": "5.0.0",
+            "metadata_sha256": "6fe1d05ca706e2de50c94c08c2437e90e301031c4126759983b8872f0a4ce87c"
+          },
+          {
+            "name": "dill",
+            "version": "0.4.1",
+            "metadata_sha256": "040d6c84eddf29c8c14dc2aef214962a919803f557243824dd4f8aa3b49e3868"
+          },
+          {
+            "name": "et_xmlfile",
+            "version": "2.0.0",
+            "metadata_sha256": "0e97d7ea909ed0fbe03d88bc8b6f58677cee1b07bd3353ce361cd2405915204e"
+          },
+          {
+            "name": "fonttools",
+            "version": "4.68.0",
+            "metadata_sha256": "e9c936cb3e09f35bb276054c34a99fc358f7425425f071c119f064464a03a2db"
+          },
+          {
+            "name": "frozenlist",
+            "version": "1.8.0",
+            "metadata_sha256": "946c22dc9f7e2c76f2d698f00a4306dbe49a820e2b3f1a0e22fe5286cbec35f1"
+          },
+          {
+            "name": "graphemeu",
+            "version": "0.7.2",
+            "metadata_sha256": "a282764e80221fb3e11d74dd4de69e94bbf1bc647f7985fc44804b269f41c3ee"
+          },
+          {
+            "name": "hjson",
+            "version": "3.0.2",
+            "metadata_sha256": "5e5ed0d4d61467a6bcef3d33dba3dc5b59f39a539ca5f1d7ef0e9902538860d0"
+          },
+          {
+            "name": "idna",
+            "version": "3.18",
+            "metadata_sha256": "46dfe6e5ac462d0f680ecd9abcf66e829b6a2334824b4d9e3979b31135caf281"
+          },
+          {
+            "name": "importlib_metadata",
+            "version": "10.2.0",
+            "metadata_sha256": "525bca4c4de9f3566cc8f52b5c9d18b9705bc7c29e72c666339637dbcf8b8ba1"
+          },
+          {
+            "name": "itsdangerous",
+            "version": "2.2.0",
+            "metadata_sha256": "d2b934fb56708a1b94e439f0255c0f5a8108e3258ec827b18a1dc9c991db9611"
+          },
+          {
+            "name": "kiwisolver",
+            "version": "1.5.1",
+            "metadata_sha256": "f07b7b6c0c9c2a624c8a31f931e16712f2cf3490e7dfd51643d68e9d42d4b2c9"
+          },
+          {
+            "name": "lazy-importer",
+            "version": "0.1.0",
+            "metadata_sha256": "d9cc010179802d54bbf5eb58545788edfa391d57736970a4a6573375f012bdf5"
+          },
+          {
+            "name": "matplotlib",
+            "version": "3.8.4",
+            "metadata_sha256": "e0b6579bb1d479c2ca82dd0afd1e37e0d2f31a572d5b3947f8e9387c11708de0"
+          },
+          {
+            "name": "maturin",
+            "version": "1.5.1",
+            "metadata_sha256": "c2fcc6a04f006bd94ae4758b9e0a3c154fb0dbe5297d0c77f98b44a94377194b"
+          },
+          {
+            "name": "moocore",
+            "version": "0.3.2",
+            "metadata_sha256": "914e6debec7827f60d51ad41528f207d4fe0c5a2991a021a33681cc45ef1fceb"
+          },
+          {
+            "name": "msgpack",
+            "version": "1.1.0",
+            "metadata_sha256": "520352194463962d92080bedeb64020f8231869a7929f1582b720dfe01b9d366"
+          },
+          {
+            "name": "multidict",
+            "version": "6.7.1",
+            "metadata_sha256": "4913fdaae936a309c29b89b98c2dbebd237203fb27ab9e68ae5e4ec17ba3024f"
+          },
+          {
+            "name": "narwhals",
+            "version": "2.28.0",
+            "metadata_sha256": "d0da2a7f975c93dc3845bf5d56a4ec09b83709bc31330f5a9cc2031b2a729aed"
+          },
+          {
+            "name": "nest-asyncio",
+            "version": "1.6.0",
+            "metadata_sha256": "7f7b98f9e1a28a9597d70df9158175a22d05446ce4b328908d920e7293d35bd2"
+          },
+          {
+            "name": "numpy",
+            "version": "1.26.4",
+            "metadata_sha256": "b09734a7fed44e84b4c8161934ce532dff1e779ec6822d415644d117f6381070"
+          },
+          {
+            "name": "openpyxl",
+            "version": "3.1.5",
+            "metadata_sha256": "23f80ca9830dd89435da1710f26deda8f81e5409287e74540210c72627a4ad96"
+          },
+          {
+            "name": "orjson",
+            "version": "3.11.9",
+            "metadata_sha256": "288a4d616e68837ef98059bb71059b7910b72159b7b7ad2875c8bb81463c1887"
+          },
+          {
+            "name": "packaging",
+            "version": "26.3",
+            "metadata_sha256": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763"
+          },
+          {
+            "name": "pandas",
+            "version": "2.2.2",
+            "metadata_sha256": "bb325559eb7e7cb0ac333a2ddeb79b998e7870626973b87d033ebdf4acd08ee7"
+          },
+          {
+            "name": "passivbot",
+            "version": "9.0.0",
+            "metadata_sha256": "0eda1f1c42e57d42e539341095bf46201fe3ccde224bef4082d5f65391675348"
+          },
+          {
+            "name": "passivbot",
+            "version": "9.0.0.dev0",
+            "metadata_sha256": "bc0c83e8c269edb0ca64925b44396029cf0f6334a844c10fdf3cfc508b9f7281"
+          },
+          {
+            "name": "pillow",
+            "version": "13.0.0",
+            "metadata_sha256": "dba7fdfe24e302f46bae562f55d66cc367c0618abae9894a1ebec93dc8f0e511"
+          },
+          {
+            "name": "pip",
+            "version": "24.0",
+            "metadata_sha256": "90d11f277fd5868da679ee257c97656dde511c8aac7d025231407e6ce90839e2"
+          },
+          {
+            "name": "platformdirs",
+            "version": "4.14.5",
+            "metadata_sha256": "707dadf34f860bd32d498e7d4d7ca9f8df4bec218de1c58f2579ee6bf93d8026"
+          },
+          {
+            "name": "plotly",
+            "version": "6.0.1",
+            "metadata_sha256": "3d6657af8f0f133625d5d68019ae12e9a7dcae0274129d709085ef6bda3f4e02"
+          },
+          {
+            "name": "portalocker",
+            "version": "3.2.0",
+            "metadata_sha256": "1a6cc9434cfd4a373630949c8807ab6c30f4783ad2024151eea755f0766ecc03"
+          },
+          {
+            "name": "prettytable",
+            "version": "3.11.0",
+            "metadata_sha256": "cfb2338d02adbd687e1a090c7dac2ca39d36e0430581238808da8d4ac4cde211"
+          },
+          {
+            "name": "propcache",
+            "version": "0.5.2",
+            "metadata_sha256": "f534495cdd2f915af8e649783d95fddcb1a05a1ac181850f0c973c0a78f7bbae"
+          },
+          {
+            "name": "psutil",
+            "version": "5.9.8",
+            "metadata_sha256": "19f679f9f89daead325ce0a0c8de1fba70a554793a47fcdf273fb714ac742a35"
+          },
+          {
+            "name": "pycparser",
+            "version": "3.0",
+            "metadata_sha256": "f547a60b0ab54cc2f242213d1f87960ad80df7dd5dfeb98d17a444d48bfb6b93"
+          },
+          {
+            "name": "pyecharts",
+            "version": "1.9.1",
+            "metadata_sha256": "e0c3ccedc4c6eb040b8fbe0b80f0e8e2bc4232e4e08b3ce77a7651c178715a73"
+          },
+          {
+            "name": "pymoo",
+            "version": "0.6.1.5",
+            "metadata_sha256": "202fbd1506f7ae744b711ed0fc27906f455bc78bbfb2a4407713475f18164642"
+          },
+          {
+            "name": "pyparsing",
+            "version": "3.3.3",
+            "metadata_sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497"
+          },
+          {
+            "name": "python-dateutil",
+            "version": "2.9.0.post0",
+            "metadata_sha256": "a9d436da322be808332f98d88325998e87cb693a678a9969feb4cfad729a6e93"
+          },
+          {
+            "name": "pytz",
+            "version": "2026.6",
+            "metadata_sha256": "25de974e5d389a44fdedb89074f9ce19de3c7ab685b682e9a945d1ab36fc60a5"
+          },
+          {
+            "name": "requests",
+            "version": "2.34.2",
+            "metadata_sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27"
+          },
+          {
+            "name": "retrying",
+            "version": "1.4.2",
+            "metadata_sha256": "3818733f785dc97c92d784c2fe373d35fdab817fafb6b8a44ec49ff32d65b44b"
+          },
+          {
+            "name": "scipy",
+            "version": "1.16.3",
+            "metadata_sha256": "a54602d0aa61fb25ac030b1d7b0faf0c8cfec508290d4d824198d6b43647ec1b"
+          },
+          {
+            "name": "setuptools",
+            "version": "82.0.1",
+            "metadata_sha256": "75683f40e1121ebccbbca4d679ae2dbf8a0be0ba91531df285b28abe927a43f8"
+          },
+          {
+            "name": "simplejson",
+            "version": "4.3.0",
+            "metadata_sha256": "8fe82fe99e72f9ff3604a840f4d2bfd9746c7537de8a950ca8e98260bb78f9a8"
+          },
+          {
+            "name": "six",
+            "version": "1.17.0",
+            "metadata_sha256": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468"
+          },
+          {
+            "name": "sortedcontainers",
+            "version": "2.4.0",
+            "metadata_sha256": "eedf115109e215001e904da0882851beae50b03c0b0161a8b9e74b7cfd679473"
+          },
+          {
+            "name": "tqdm",
+            "version": "4.66.5",
+            "metadata_sha256": "39bc45fbe6ec7e76d009f93903e22c84eb186ec03ddc843a06468b99a4c93246"
+          },
+          {
+            "name": "typing_extensions",
+            "version": "4.16.0",
+            "metadata_sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+          },
+          {
+            "name": "tzdata",
+            "version": "2026.6",
+            "metadata_sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+          },
+          {
+            "name": "urllib3",
+            "version": "2.7.0",
+            "metadata_sha256": "66147856d30bbb6bed01c6ce3326d0f48d84ed5f286ac177633a1486b82eace5"
+          },
+          {
+            "name": "uvloop",
+            "version": "0.22.1",
+            "metadata_sha256": "7106328da9670776c358802971b7dc41c0b86ed3673bf9cc4c0d5e11ff2f3583"
+          },
+          {
+            "name": "wcwidth",
+            "version": "0.9.4",
+            "metadata_sha256": "180d42f593e4840a9672498f42d83709e85f43da2ad8c7c11e3a1c7622c74da5"
+          },
+          {
+            "name": "wrapt",
+            "version": "2.5.2",
+            "metadata_sha256": "ceab6c052af5f2dfe7d70e4e57521a9556c0f106a327aa897d66fd0c26e9db89"
+          },
+          {
+            "name": "yarl",
+            "version": "1.24.2",
+            "metadata_sha256": "12b3abe92e9854917cbfc98bd9593828a2d1123c874be76cd811abddfd481d3f"
+          },
+          {
+            "name": "zipp",
+            "version": "4.1.2",
+            "metadata_sha256": "f84611a1ae509959f8a60875c24ff61793a67ca575cb5fdfa98076d3531bdbf9"
+          },
+          {
+            "name": "zlib-ng",
+            "version": "1.0.0",
+            "metadata_sha256": "3bc858d1e378f5a043202112359a82df3d842df8eb0898af2ed9e8c5ad4a0ca5"
+          }
+        ]
+      },
+      "rust_source_sha256": "ddd3c0cc7253fa029ce48444059df3e54def42e93b10277631935349feca87dd",
+      "rust_artifact_sha256": "7172b119994a7d26dfe91be09ae794f19e6eae221abdcfdcff43e0b58465f4ba"
+    }
+  },
+  "kind": "backtest",
+  "coins": [
+    "HYPE"
+  ],
+  "data_source": "combined",
+  "windows": [
+    {
+      "start_date": "2025-01-16T00:00:00",
+      "end_date": "2026-12-16"
+    }
+  ],
+  "envelope_days": 699,
+  "completed_at": "2026-12-16T17:28:58.687Z",
+  "artifacts": {
+    "analysis.json": "analysis.json",
+    "balance_and_equity.npz": "balance_and_equity.npz",
+    "config.json": "config.json",
+    "dataset.json": "dataset.json",
+    "fills.csv": "fills.csv",
+    "hsl_report.json": "hsl_report.json",
+    "hsl_trace.npz": "hsl_trace.npz",
+    "reports/equity.png": "reports/equity.png",
+    "reports/hsl_episodes.csv": "reports/hsl_episodes.csv",
+    "reports/report.json": "reports/report.json",
+    "reports/total_wallet_exposure.png": "reports/total_wallet_exposure.png",
+    "result.json": "result.json",
+    "session.json": "session.json",
+    "timings.json": "timings.json"
+  }
+}

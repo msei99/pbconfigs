@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "scope": "standalone",
+  "total_seconds": 5.645095725019928,
+  "stages_seconds": {
+    "startup": 0.9307069570058957,
+    "configuration": 0.16503435402410105,
+    "preparation": 0.5326055139885284,
+    "identity": 0.14051121601369232,
+    "backtest": 1.855270604020916,
+    "frames": 0.20273565303068608,
+    "metadata_export": 0.0253438469953835,
+    "fills_export": 0.01486268499866128,
+    "equity_export": 0.4761669280123897,
+    "hsl_export": 0.0014904310228303075,
+    "reports": 1.2976460159989074
+  },
+  "native_milliseconds": {
+    "rust_input_parse_ms": 1.089324,
+    "rust_backtest_init_ms": 0.031328,
+    "rust_simulation_ms": 1802.504084,
+    "rust_core_metrics_finalize_ms": 0.040432,
+    "rust_hsl_conversion_ms": 0.068808,
+    "rust_artifact_conversion_ms": 18.652067000000002,
+    "rust_total_ms": 1822.3936680000002
+  },
+  "report_status": "complete"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "equity": {
+    "file": "balance_and_equity.npz",
+    "schema_version": 1,
+    "rows": 983521,
+    "columns": [
+      "usd_total_equity",
+      "btc_total_equity",
+      "strategy_equity",
+      "usd_cash_wallet",
+      "usd_total_balance",
+      "btc_cash_wallet",
+      "btc_total_balance"
+    ],
+    "timestamp_unit": "ms",
+    "value_dtype": "float64"
+  },
+  "hsl": {
+    "metadata": "hsl_report.json",
+    "trace": {
+      "schema_version": 1,
+      "file": "hsl_trace.npz",
+      "rows": 0,
+      "timestamp_unit": "ms",
+      "value_dtype": "float64",
+      "retention": "exposed, cooldown and final inactive boundary"
+    }
+  },
+  "fills": "fills.csv",
+  "analysis": "analysis.json"
+}

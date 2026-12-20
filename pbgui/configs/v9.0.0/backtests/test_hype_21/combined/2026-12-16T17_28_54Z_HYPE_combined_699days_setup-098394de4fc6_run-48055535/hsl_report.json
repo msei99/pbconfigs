@@ -1,0 +1,38 @@
+{
+  "coins": [
+    "HYPE"
+  ],
+  "detailed": false,
+  "engine": "hsl",
+  "events": [],
+  "execution_episodes": [],
+  "mode": "coin",
+  "samples": [],
+  "schema_version": 1,
+  "scopes": [],
+  "summary": {
+    "observed_duration_ms": 60393600000,
+    "observed_minutes": 1006560.0,
+    "panic_close_fills": 0,
+    "panic_fill_loss_sum_usd": 0.0,
+    "red_duration_ms": 0,
+    "red_minutes": 0.0,
+    "restarts": 0,
+    "restarts_long": 0,
+    "restarts_short": 0,
+    "signal_ema_max_fraction": 0.0,
+    "signal_raw_max_fraction": 0.0,
+    "trigger_signal_max_fraction": 0.0,
+    "triggers": 0,
+    "triggers_long": 0,
+    "triggers_short": 0
+  },
+  "trace": {
+    "schema_version": 1,
+    "file": "hsl_trace.npz",
+    "rows": 0,
+    "timestamp_unit": "ms",
+    "value_dtype": "float64",
+    "retention": "exposed, cooldown and final inactive boundary"
+  }
+}

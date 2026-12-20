@@ -1,0 +1,83 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6",
+    "cache_hash": "6b70397571042bb6",
+    "cache_meta_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "HYPE": 0
+    },
+    "coins": [
+        "HYPE"
+    ],
+    "coins_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "62a43252277dc7e9b89db1111a9c1bddc7df14490a459cfd1fa43826ed384344",
+        "candidate_report": "f79ae8a86feb50684e26a61f543e56f02c97bdac545a71f018e518283e4cefe8",
+        "coins": "443320afbd6439629634291a244c0780837725180019a7840243906475fc6ed0",
+        "hlcvs": "91c04da88271deee14054ee8e8a3940a426d28adfa14131a62fe4086a68452ae",
+        "market_specific_settings": "a72eb3cbf836ae5e72d8ae50669d4d809865490594b9e7907b983fddd6c0bd6e",
+        "timestamps": "0f4d6a408a79be170896e682009b4f4ea6c93dd8572f7b47eb3372b8257dae0b"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "combined",
+    "hlcv_cache_dir": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6",
+    "hlcvs_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "source_selection": {
+            "HYPE": {
+                "configured_priority": [
+                    "bybit",
+                    "hyperliquid"
+                ],
+                "forced": false,
+                "selected_exchange": "bybit",
+                "selected_quality": {
+                    "coverage_count": 1050160,
+                    "first_ts": 1734369660000,
+                    "full_range": true,
+                    "gap_count": 0,
+                    "last_ts": 1797379200000
+                },
+                "selection_reason": "only_usable_candidate"
+            }
+        },
+        "volume_normalization": {
+            "enabled": true,
+            "exchange_counts": {
+                "bybit": 1
+            },
+            "method": "single_exchange_identity",
+            "pair_estimates": {},
+            "reference_exchange": "bybit",
+            "reference_selection_reason": "configured_exchange_priority",
+            "scale_factors_to_reference": {
+                "bybit": 1.0
+            },
+            "window_end_ts_exclusive": 1797379200000,
+            "window_start_ts": 1792195200000
+        }
+    },
+    "requested_end_date": "2026-12-16",
+    "requested_start_date": "2025-01-16",
+    "side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__6b70397571042bb6/timestamps.npy.gz"
+}

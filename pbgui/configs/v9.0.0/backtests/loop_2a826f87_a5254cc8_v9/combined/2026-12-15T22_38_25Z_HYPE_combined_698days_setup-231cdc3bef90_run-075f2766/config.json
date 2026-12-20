@@ -1,0 +1,495 @@
+{
+    "config": {
+        "backtest": {
+            "acquisition_mode": "auto",
+            "balance_sample_divider": 60,
+            "base_dir": "/home/mani/software/pbgui/data/bt_v9_results/loop_2a826f87_a5254cc8_v9/eccb5ed0-6bad-427f-83d5-005dce03c668",
+            "btc_collateral_target_ratio": 0,
+            "candle_interval_minutes": 1,
+            "coin_sources": {},
+            "compress_cache": true,
+            "dynamic_wel_by_tradability": true,
+            "end_date": "2026-12-15",
+            "equity_floor_fraction": 0.05,
+            "ew_half_life_days": 360.0,
+            "exchanges": ["bybit", "hyperliquid"],
+            "filter_by_min_effective_cost": null,
+            "gap_tolerance_ohlcvs_minutes": 120,
+            "hlcvs_data_dir": null,
+            "hlcvs_data_override_mode": "intersection",
+            "hsl_detailed_report": false,
+            "limit_order_fill_buffer_fraction": 0.0005,
+            "maker_fee_override_fraction": 0.0004,
+            "market_order_slippage_fraction": 0.0005,
+            "market_settings": {"overrides": {}, "overrides_by_exchange": {}},
+            "market_settings_sources": {},
+            "max_usd_debt_to_wallet_value_ratio": null,
+            "offline": false,
+            "ohlcv_source_dir": null,
+            "organillo_csv": null,
+            "organillo_sha256": null,
+            "reducer": {"default": "mean"},
+            "scenarios": [
+                {"label": "base"},
+                {
+                    "coins": [
+                        "AAVE",
+                        "APT",
+                        "BNB",
+                        "ENA",
+                        "ETC",
+                        "GRAM",
+                        "INJ",
+                        "LTC",
+                        "ONDO",
+                        "TAO",
+                        "XLM",
+                        "ZEC"
+                    ],
+                    "label": "subset_1"
+                },
+                {
+                    "coins": [
+                        "ADA",
+                        "ARB",
+                        "AVAX",
+                        "BTC",
+                        "DOGE",
+                        "ETH",
+                        "HBAR",
+                        "MORPHO",
+                        "POL",
+                        "SOL",
+                        "UNI",
+                        "XMR"
+                    ],
+                    "label": "subset_2"
+                },
+                {
+                    "coins": [
+                        "ALGO",
+                        "ASTER",
+                        "BCH",
+                        "DOT",
+                        "FIL",
+                        "HYPE",
+                        "LINK",
+                        "NEAR",
+                        "QNT",
+                        "SUI",
+                        "TRX",
+                        "WLD",
+                        "XRP"
+                    ],
+                    "label": "subset_3"
+                },
+                {
+                    "end_date": "2023-06-01",
+                    "label": "bear_2022",
+                    "start_date": "2022-01-01"
+                },
+                {
+                    "label": "cost_stress_2x",
+                    "overrides": {
+                        "backtest.limit_order_fill_buffer_fraction": 0.001,
+                        "backtest.maker_fee_override_fraction": 0.0008
+                    }
+                }
+            ],
+            "start_date": "2025-01-16",
+            "starting_balance": 100000,
+            "suite_enabled": false,
+            "taker_fee_override_fraction": 0.00055,
+            "volume_normalization": true
+        },
+        "bot": {
+            "global": {
+                "entry_cooldown": {
+                    "base_duration_minutes": 29.388203,
+                    "max_duration_minutes": 360,
+                    "min_duration_minutes": 1,
+                    "weights_minutes": {
+                        "adverse_directionality": 20.226169,
+                        "exposure_ratio": 2.6610629
+                    }
+                },
+                "forager": {
+                    "always_include": [],
+                    "log_range_ema_span_minutes": 1856.2118,
+                    "rms_directionality_ema_span_minutes": 2179.8856,
+                    "score_hysteresis_margin": 0.02,
+                    "score_weights": {
+                        "ema_readiness": 0.22812909201597234,
+                        "log_range": 0.3887780283123959,
+                        "rms_directionality": 0.34923144063945005,
+                        "volume": 0.033861439032181764
+                    },
+                    "volume_ema_span_minutes": 479.49336
+                },
+                "risk": {
+                    "hsl": {
+                        "cooldown_after_red_minutes": 2160,
+                        "drawdown_fraction_ema_span_minutes": 720,
+                        "drawdown_threshold_fraction": 0.15,
+                        "enabled": false,
+                        "memory_ema_span_minutes": 43200,
+                        "panic_close_order_type": "limit",
+                        "scale_budget_with_excess_allowance": false
+                    },
+                    "max_positions": 1,
+                    "position_exposure_enforcer": {"enabled": false, "threshold_ratio": 1},
+                    "total_exposure_enforcer": {
+                        "enabled": false,
+                        "policy": "reduce_overweight",
+                        "threshold_ratio": 1
+                    },
+                    "total_wallet_exposure_limit_ratio": 3.97,
+                    "unstuck": {
+                        "ema_distance_fraction": -0.047491595,
+                        "ema_gating_enabled": true,
+                        "ema_span_0_minutes": 431.30526,
+                        "ema_span_1_minutes": 2460.1193,
+                        "enabled": false,
+                        "exposure_trigger_ratio": 0.55261617,
+                        "loss_allowance_fraction": 0.0037045229
+                    },
+                    "we_excess_allowance_fraction": 0.32536592
+                },
+                "strategy": {
+                    "ema_anchor": {
+                        "base_qty_fraction": 0.1874,
+                        "ema_span_0_minutes": 2678,
+                        "ema_span_1_minutes": 1968,
+                        "entry_qty_exposure_coefficient": 1.43,
+                        "inventory_offset_exposure_coefficient": 0.206,
+                        "offset_base": 0.0223,
+                        "offset_log_range_1h_slope": 0.31443,
+                        "offset_log_range_1m_slope": 0.20515999999999998,
+                        "offset_log_range_ema_span_1h_candles": 592,
+                        "offset_log_range_ema_span_minutes": 234
+                    }
+                },
+                "universe": {
+                    "approved_coins": ["HYPE"],
+                    "filter_by_min_effective_cost": true,
+                    "ignored_coins": [],
+                    "minimum_coin_age_days": 0
+                }
+            },
+            "long": {
+                "enabled": true,
+                "risk": {"hsl": {"enabled": false}, "max_positions": 1},
+                "universe": {"approved_coins": ["HYPE"]}
+            },
+            "portfolio": {
+                "execution": {
+                    "market_order_near_touch_fraction": 0.001,
+                    "market_orders_allowed": false
+                },
+                "hedge_mode": false,
+                "risk": {
+                    "hsl": {"scope": "coin"},
+                    "loss_realization": {
+                        "loss_gate": {"enabled": false},
+                        "memory_ema_span_minutes": 85511.137
+                    }
+                },
+                "strategy_kind": "ema_anchor",
+                "warmup": {"activation_span_fraction": 0.3, "max_minutes": null}
+            },
+            "short": {
+                "enabled": false,
+                "risk": {
+                    "hsl": {"enabled": false},
+                    "max_positions": 0,
+                    "total_wallet_exposure_limit_ratio": 0
+                },
+                "universe": {"approved_coins": ["HYPE"], "ignored_coins": []}
+            }
+        },
+        "coin_overrides": {},
+        "config_version": "v9.0.0",
+        "live": {
+            "account": {
+                "balance_hysteresis_snap_fraction": 0.01,
+                "balance_override": null,
+                "leverage": 10,
+                "margin_mode_preference": "cross",
+                "user": "passivbot_default"
+            },
+            "api": {
+                "custom_endpoints_path": null,
+                "market_snapshot_ticker_strategy": "auto",
+                "max_concurrent_api_requests": null,
+                "recv_window_milliseconds": 5000
+            },
+            "candles": {
+                "candle_lock_timeout_seconds": 10,
+                "enable_archive_candle_fetch": false,
+                "enable_forager_ws_candles": true,
+                "forager_ws_candle_rest_audit_minutes": 30,
+                "inactive_coin_candle_ttl_minutes": 10,
+                "max_active_candle_tail_gap_minutes": 10,
+                "max_disk_candles_per_symbol_per_tf": 2000000,
+                "max_forager_candle_refresh_seconds": 45,
+                "max_forager_candle_staleness_minutes": null,
+                "max_memory_candles_per_symbol": 200000,
+                "max_ohlcv_fetches_per_minute": 30
+            },
+            "execution": {
+                "execution_delay_seconds": 2,
+                "limit_order_create_max_market_distance_fraction": 0.8,
+                "max_n_cancellations_per_batch": 5,
+                "max_n_creations_per_batch": 3,
+                "order_match_tolerance_fraction": 0.0002,
+                "order_replacement_churn_gate_activation_count": 10,
+                "order_replacement_churn_gate_market_distance_fraction": 0.005,
+                "order_replacement_churn_gate_stability_minutes": 2,
+                "order_replacement_churn_gate_window_minutes": 10,
+                "time_in_force": "good_till_cancelled"
+            },
+            "fills": {
+                "fallback_fee_fraction": 0.0002,
+                "fee_conversion_max_age_milliseconds": 86400000,
+                "fills_confirmation_overlap_minutes": 60,
+                "fills_recent_overlap_minutes": 10,
+                "max_abs_fee_fraction": 0.001
+            },
+            "modes": {
+                "disapproved_position": "graceful_stop",
+                "long": null,
+                "short": null
+            },
+            "recovery": {
+                "exchange_symbol_unavailable_cooldown_hours": 6,
+                "max_n_restarts_per_day": 10
+            },
+            "startup": {
+                "defer_broad_candle_warmup": true,
+                "force_cold_startup": false,
+                "risk_bootstrap_max_lookback_minutes": 129600.0,
+                "startup_phase_budgets": {},
+                "warmup_concurrency": "auto",
+                "warmup_jitter_seconds": 30
+            }
+        },
+        "logging": {
+            "backup_count": 5,
+            "dir": "logs",
+            "forager_no_entries_warning_minutes": 15,
+            "level": 1,
+            "live_event_debug_profiles": [],
+            "max_bytes_mib": 10.0,
+            "memory_snapshot_interval_minutes": 30,
+            "persist_to_file": true,
+            "rotation": true,
+            "volume_refresh_info_threshold_seconds": 30
+        },
+        "monitor": {
+            "checkpoint_interval_minutes": 10.0,
+            "compress_rotated_segments": true,
+            "emit_completed_candles": true,
+            "enabled": true,
+            "event_rotation_mib": 128.0,
+            "event_rotation_minutes": 60.0,
+            "include_raw_fill_payloads": false,
+            "max_total_bytes": 1073741824,
+            "price_tick_min_interval_milliseconds": 500,
+            "retain_candles": true,
+            "retain_days": 7.0,
+            "retain_fills": true,
+            "retain_price_ticks": true,
+            "root_dir": "monitor",
+            "snapshot_interval_seconds": 1.0
+        },
+        "optimize": {
+            "backend": "gpu",
+            "bounds": {
+                "global": {
+                    "entry_cooldown": {
+                        "base_duration_minutes": [1, 60],
+                        "min_duration_minutes": [1, 1],
+                        "weights_minutes": {
+                            "adverse_directionality": [1, 100],
+                            "exposure_ratio": [1, 100]
+                        }
+                    },
+                    "risk": {
+                        "max_positions": [1, 1, 1],
+                        "total_wallet_exposure_limit_ratio": [0.5, 8, 0.01],
+                        "we_excess_allowance_fraction": [0, 0.5]
+                    },
+                    "strategy": {
+                        "ema_anchor": {
+                            "base_qty_fraction": [0.001, 0.2, 0.0001],
+                            "ema_span_0_minutes": [20, 4320, 1],
+                            "ema_span_1_minutes": [20, 4320, 1],
+                            "entry_qty_exposure_coefficient": [0, 4, 0.01],
+                            "inventory_offset_exposure_coefficient": [0, 2, 0.001],
+                            "offset_base": [0, 0.05, 0.0001],
+                            "offset_log_range_1h_slope": [0, 2],
+                            "offset_log_range_1m_slope": [0, 2],
+                            "offset_log_range_ema_span_1h_candles": [1, 672, 1],
+                            "offset_log_range_ema_span_minutes": [5, 720, 1]
+                        }
+                    }
+                },
+                "long": {"risk": {"max_positions": [1, 1]}},
+                "short": {
+                    "risk": {
+                        "max_positions": [0, 0],
+                        "total_wallet_exposure_limit_ratio": [0, 0]
+                    }
+                }
+            },
+            "compress_results_file": true,
+            "enable_overrides": [],
+            "fixed_params": [],
+            "fixed_runtime_overrides": {
+                "bot.global.risk.hsl.enabled": false,
+                "bot.long.risk.hsl.enabled": false,
+                "bot.short.risk.hsl.enabled": false
+            },
+            "gpu": {
+                "batch_size": null,
+                "checkpoint_interval_seconds": 5,
+                "max_dispatch_candidate_bars": null,
+                "screening": {
+                    "min_survivors": 64,
+                    "scenarios": [],
+                    "survival_fraction": 0.1
+                },
+                "search_cohort_size": null,
+                "tuning_mode": "max"
+            },
+            "iters": 16384,
+            "limits": [
+                {
+                    "enabled": true,
+                    "metric": "backtest_completion_fraction",
+                    "penalize_if": "less_than",
+                    "reducer": "min",
+                    "value": 1
+                },
+                {
+                    "enabled": true,
+                    "metric": "drawdown_max_fraction_strategy_equity",
+                    "penalize_if": "greater_than",
+                    "reducer": "max",
+                    "value": 0.5
+                },
+                {
+                    "enabled": false,
+                    "metric": "peak_recovery_max_days_strategy_equity",
+                    "penalize_if": "greater_than",
+                    "reducer": "max",
+                    "value": 240
+                }
+            ],
+            "n_cpus": 21,
+            "objective_scenario": null,
+            "pareto_max_size": 623,
+            "population_size": null,
+            "prefilter": {
+                "adverse_directionality_score": 0.0,
+                "checks": [],
+                "exposure_probe_fractions": [0.25, 0.5, 0.8, 0.95],
+                "grid_max_entries": 1024,
+                "log_range_ema_1h": 0.0,
+                "log_range_ema_1m": 0.0,
+                "penalty_weight": 1000000.0
+            },
+            "pymoo": {
+                "algorithm": "auto",
+                "algorithms": {
+                    "nsga2": {},
+                    "nsga3": {
+                        "ref_dirs": {"method": "das_dennis", "n_partitions": "auto"}
+                    }
+                },
+                "shared": {
+                    "crossover_distribution_index": 20.0,
+                    "crossover_probability_per_variable": 0.5,
+                    "eliminate_duplicates": true,
+                    "mutation_distribution_index": 20.0,
+                    "mutation_probability": "auto",
+                    "mutation_probability_per_variable": "auto"
+                }
+            },
+            "round_to_n_significant_digits": 8,
+            "scoring": [
+                {
+                    "goal": "max",
+                    "metric": "cagr_fraction_strategy_equity",
+                    "reducer": "min",
+                    "scenario": null
+                },
+                {
+                    "goal": "max",
+                    "metric": "cagr_fraction_strategy_equity_ew",
+                    "reducer": "mean",
+                    "scenario": null
+                }
+            ],
+            "seed": 1576584303,
+            "write_all_results": true
+        }
+    },
+    "metrics": {
+        "definition_version": 2,
+        "effective_end_date": "2026-12-15T00:00:00Z",
+        "effective_start_date": "2025-01-16T00:00:00Z",
+        "sources": {
+            "combined": {
+                "actual_end_timestamp_ms": 1797292800000,
+                "daily_first_close_timestamp_ms": 1736985600000,
+                "daily_last_close_timestamp_ms": 1797292800000,
+                "daily_return_count": 698,
+                "definition_version": 2,
+                "equity_observation_count": 1005121,
+                "ew_half_life_days": 360.0,
+                "fill_count": 1459,
+                "holding_episode_count": 204,
+                "hsl_enabled": false,
+                "hsl_execution_episode_count": 0,
+                "hsl_trigger_count": 0,
+                "intended_end_timestamp_ms": 1797292800000,
+                "observation_interval_ms": 60000,
+                "peak_recovery_tail_censored": true,
+                "start_timestamp_ms": 1736985600000,
+                "year_days": 365.25
+            }
+        },
+        "stats": {
+            "backtest_completion_fraction": {"mean": 1.0},
+            "cagr_fraction_strategy_equity": {"mean": 9.392588233577026},
+            "cagr_fraction_strategy_equity_ew": {"mean": 4.924237346652008},
+            "drawdown_max_fraction_strategy_equity": {"mean": 0.4577204875704724},
+            "fills_gap_max_days": {"mean": 16.36111111111111},
+            "fills_gap_time_weighted_mean_hours": {"mean": 64.67165008489864},
+            "gross_exposure_max_ratio_strategy_equity": {"mean": 4.523853198012546},
+            "gross_exposure_rms_ratio_strategy_equity": {"mean": 0.4559236112427943},
+            "gross_turnover_ratio_per_day": {"mean": 1.470379812526343},
+            "hsl_execution_episode_count": {"mean": 0.0},
+            "hsl_panic_episode_loss_max_fraction": {"mean": 0.0},
+            "hsl_panic_episode_loss_mean_fraction": {"mean": 0.0},
+            "hsl_red_time_fraction": {"mean": 0.0},
+            "hsl_triggers_per_year": {"mean": 0.0},
+            "loss_profit_ratio": {"mean": 0.46799238660888376},
+            "omega_ratio_strategy_equity": {"mean": 2.799489011639766},
+            "pain_index_fraction_strategy_equity": {"mean": 0.020898381699892995},
+            "peak_recovery_max_days_strategy_equity": {"mean": 77.09791666666666},
+            "position_exposure_utilization_rms_ratio_long": {"mean": 0.11329990052425021},
+            "position_exposure_utilization_rms_ratio_short": {"mean": 0.0},
+            "position_held_max_days": {"mean": 7.117361111111111},
+            "position_held_time_weighted_mean_hours": {"mean": 70.09760090886243},
+            "sharpe_ratio_strategy_equity": {"mean": 4.659211339275408},
+            "short_net_profit_contribution_fraction": {"mean": 0.0},
+            "sortino_ratio_strategy_equity": {"mean": 9.082846173073248},
+            "ulcer_index_fraction_strategy_equity": {"mean": 0.03469128307089675},
+            "volatility_annual_fraction_strategy_equity": {"mean": 0.5337853837185741}
+        }
+    },
+    "provenance": {"dataset": "dataset.json"},
+    "result_version": 1
+}

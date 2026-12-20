@@ -1,0 +1,131 @@
+{
+    "btc_usd_prices_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/btc_usd_prices.npy.gz",
+    "cache_build_side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "cache_dir_label": "combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd",
+    "cache_hash": "9c8ef44ffea2bdfd",
+    "cache_meta_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/cache_meta.json",
+    "candle_interval_minutes": 1,
+    "coin_index": {
+        "HYPE": 0
+    },
+    "coins": [
+        "HYPE"
+    ],
+    "coins_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/coins.json",
+    "content_hashes": {
+        "btc_usd_prices": "62a43252277dc7e9b89db1111a9c1bddc7df14490a459cfd1fa43826ed384344",
+        "candidate_report": "c69dc2f16cd844dc354c12b9f582772186cc27444451cbf55b468c7ca1310598",
+        "coins": "443320afbd6439629634291a244c0780837725180019a7840243906475fc6ed0",
+        "hlcvs": "91c04da88271deee14054ee8e8a3940a426d28adfa14131a62fe4086a68452ae",
+        "market_specific_settings": "7312ccac6c991802178fc149210a9778a2fb3a8bb5d69656b8f08f0106c81ce8",
+        "timestamps": "0f4d6a408a79be170896e682009b4f4ea6c93dd8572f7b47eb3372b8257dae0b"
+    },
+    "dataset_override": false,
+    "dataset_override_meta": {},
+    "dataset_override_mode": "intersection",
+    "exchange": "combined",
+    "hlcv_cache_dir": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd",
+    "hlcvs_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/hlcvs.npy.gz",
+    "manifest_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/manifest.json",
+    "manifest_missing": false,
+    "manifest_schema_version": 1,
+    "market_specific_settings_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/market_specific_settings.json",
+    "materialization_schema_version": 1,
+    "preparation": {
+        "offline_snapshot": {
+            "boundary_proof_version": 3,
+            "metadata": {
+                "caches/bybit/markets.json": {
+                    "mtime_ns": 1797374273792380196,
+                    "sha256": "349d2ea968ca46fa36bc134b053d16bbedf9fd15da2908b878fbc220327380ec",
+                    "size_bytes": 5661954
+                },
+                "caches/hyperliquid/markets.json": {
+                    "mtime_ns": 1797374286358584994,
+                    "sha256": "c9730c6becc81ffabf0a78d8a708d9d3a053e2d7d857fd4cb3245f11f9d53974",
+                    "size_bytes": 745114
+                }
+            },
+            "ranges": [
+                {
+                    "actual_end_ms": 1797379200000,
+                    "actual_start_ms": 1734369660000,
+                    "exchange": "bybit",
+                    "requested_end_ms": 1797379200000,
+                    "requested_start_ms": 1734369660000,
+                    "sha256": "538e7b012d01a666566b121dfb0e2bd3fd561d5e935cdaf4a410296b3a6f2c2e",
+                    "symbol": "HYPE/USDT:USDT",
+                    "valid_rows": 1050160
+                },
+                {
+                    "actual_end_ms": 1797379200000,
+                    "actual_start_ms": 1734369660000,
+                    "exchange": "hyperliquid",
+                    "requested_end_ms": 1797379200000,
+                    "requested_start_ms": 1734369660000,
+                    "sha256": "204e078dd3bd312b1715d481241fc79b7990edd989f54cb685f2c728b9608d10",
+                    "symbol": "HYPE/USDC:USDC",
+                    "valid_rows": 1050160
+                },
+                {
+                    "actual_end_ms": 1797379200000,
+                    "actual_start_ms": 1734369660000,
+                    "exchange": "bybit",
+                    "requested_end_ms": 1797379200000,
+                    "requested_start_ms": 1734369660000,
+                    "sha256": "20e7fb8003307046ebbb1959fbea74adecdc1cc73a78c3a1dd47e24f8a860554",
+                    "symbol": "BTC/USDT:USDT",
+                    "valid_rows": 1050160
+                }
+            ],
+            "version": 2
+        },
+        "source_selection": {
+            "HYPE": {
+                "configured_priority": [
+                    "bybit",
+                    "hyperliquid"
+                ],
+                "forced": false,
+                "selected_exchange": "bybit",
+                "selected_quality": {
+                    "coverage_count": 1050160,
+                    "first_ts": 1734369660000,
+                    "full_range": true,
+                    "gap_count": 0,
+                    "last_ts": 1797379200000
+                },
+                "selection_reason": "configured_priority_among_full_range_candidates"
+            }
+        },
+        "volume_normalization": {
+            "enabled": true,
+            "exchange_counts": {
+                "bybit": 1
+            },
+            "method": "single_exchange_identity",
+            "pair_estimates": {},
+            "reference_exchange": "bybit",
+            "reference_selection_reason": "configured_exchange_priority",
+            "scale_factors_to_reference": {
+                "bybit": 1.0
+            },
+            "window_end_ts_exclusive": 1797379200000,
+            "window_start_ts": 1792195200000
+        }
+    },
+    "requested_end_date": "2026-12-16",
+    "requested_start_date": "2025-01-16",
+    "side_membership": {
+        "long": [
+            "HYPE"
+        ],
+        "short": []
+    },
+    "timestamps_file": "/home/mani/software/pb9/caches/hlcvs_data/combined__HYPE__2024-12-16_to_2026-12-16__9c8ef44ffea2bdfd/timestamps.npy.gz"
+}

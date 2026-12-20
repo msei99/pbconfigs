@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "options": {
+    "plots": [
+      "equity",
+      "hsl",
+      "twe"
+    ],
+    "equity_scale": "log",
+    "btc": false,
+    "equity_csv": false,
+    "scope": null,
+    "fills_coins": [],
+    "fills_start_ms": null,
+    "fills_end_ms": null
+  },
+  "artifacts": [
+    "equity.png",
+    "total_wallet_exposure.png",
+    "hsl_episodes.csv"
+  ],
+  "timings_seconds": {
+    "equity": 0.8586567330057733,
+    "hsl": 0.0034576620091684163,
+    "twe": 0.316027249005856
+  }
+}
