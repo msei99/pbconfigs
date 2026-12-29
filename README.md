@@ -15,9 +15,15 @@ Use these configs as inspiration and research material. Always verify every stra
 
 ## Support
 
-If these configs, backtests, or PBGui itself save you time or help you improve your trading workflow, support the work here:
+These configurations and backtest results are shared for free. No donation or
+purchase is required.
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Y8Y216Q3QS)
+If you find them useful, consider supporting PBGui development. The
+[Support PBGui page](https://msei99.github.io/pbgui/support.html) brings together
+voluntary [Ko-fi support](https://ko-fi.com/Y8Y216Q3QS), server and service referral
+links, and a neutral overview of my public trading accounts.
+
+All support is optional. The configurations remain free.
 
 <!-- pbgui:scores:start -->
 ## PBGui Score Overview
